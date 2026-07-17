@@ -95,7 +95,7 @@ This page analyzes workforce composition and employee demographics.
 
 ### Dashboard Preview
 
-![Employee Demographics](Employee_Demographics.png)
+![Employee Demographics](Images/Employee_Demographics.png)
 
 ---
 
@@ -114,7 +114,7 @@ This page focuses on employee attrition and identifies factors influencing emplo
 
 ### Dashboard Preview
 
-![Attrition Analysis](Attrition_Analysis.png)
+![Attrition Analysis](Images/Attrition_Analysis.png)
 
 ---
 
@@ -133,7 +133,7 @@ This page provides insights into employee salaries, experience, and promotions.
 
 ### Dashboard Preview
 
-![Salary & Performance Analysis](Salary&Performance_Analysis.png)
+![Salary & Performance Analysis](Images/Salary&Performance_Analysis.png)
 
 ---
 
